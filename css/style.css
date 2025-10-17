@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins");
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+body {
+  color: azure;
+  font-family: "Poppins";
+  background-image: url('img/6447060c-c29a-4110-a12b-b98e3cbc2eec.jfif');
+  background-size: cover;
+}
+
+
+
+p {
+  font-family: "Bebas Neue", serif;
+  color: rgb(255, 255, 255);
+  margin-left: 20px;
+  margin-top: 6px;
+  margin-bottom: -5%;
+  font-size: 50px;
+  font-style: normal;
+}
+.container {
+  width: 80vh;
+  height: 56vh;
+  padding: 10px;
+  background-color: #000000cc;
+  margin-inline: auto;
+  margin-top: 8%;
+
+  border-radius: 42px;
+  
+ 
+}
+.items {
+  margin-top: 4vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.items input {
+  font-family: "Poppins";
+  margin-top: 4vh;
+  display: flex;
+  color: #ffffff;
+  width: 39vh;
+  border: none;
+  border-bottom: 2px solid rgb(255, 255, 255);
+
+  background-color: #91240000;
+}
+.items input:focus {
+  outline: none;
+}
+
+.button {
+  margin-top: 5vh;
+
+  border-radius: 2px;
+  padding: 5px;
+  font-family: "Poppins";
+  width: 40vh;
+  background-color: rgb(232, 41, 41);
+  color: #ffffff;
+  border: none;
+}
+.bebas-neue-regular {
+  font-family: "Bebas Neue", serif;
+  font-weight: 200;
+  font-style: normal;
+}

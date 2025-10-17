@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+body{
+    background-image: url(img/1.1.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+           
+}
+.parent {
+    display: grid;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    gap: 8px;
+  
+  height: 600px;
+
+    
+
+}
+    
+.div1 {
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    text-shadow: -3px 1px 6px rgba(0,0,0,1);
+    color: white;
+  font-size: 30px;
+  
+  width: 500px;
+    margin-left: 430px;
+    position: absolute;
+}
+
+
+
+.div3 img{
+  
+    position: absolute;
+    margin-left: 200px;
+       margin-top: 150px;
+       max-width: 350px;
+       border-radius: 14px;
+background: #300303;
+box-shadow:  8px 8px 23px #2a0303,
+             -8px -8px 23px #360303;
+   
+}
+
+.div4 {
+  
+   width: fit-content;
+   grid-column: span 2 / span 2;
+   grid-column-start: 4;
+   grid-row-start: 5;
+   margin-top: 150px;
+   margin-left: 350px;
+}
+.div4 input{
+    width: 440px;
+    background-color:rgb(67, 75, 87);
+   font-size: 30px;
+   color:rgb(255, 255, 255);
+   
+}
+
+.div5 {
+margin-top: 10px;
+    height: fit-content;
+    width: fit-content;
+      padding: 6px;
+      border-radius: 10px;
+      font-size: 20px;
+      margin-left: 350px;
+      
+width:fit-content;
+height: fit-content;
+padding: 20px;
+      background-color:rgb(67, 75, 87);
+      
+}
+.div5 textarea{
+    font-size: 20px;
+    background-color: rgba(255, 255, 255, 0);
+    color: rgb(255, 255, 255);
+    width: 402px;
+    height: 250px;
+    border: 0.5px solid black;
+    border-radius: 7px;
+    
+}
+
+.div6  {
+    margin-left: 350px;
+}
+.div6 button{
+    padding: 10px 20px;
+    background-color: #e50914;
+    width: 450px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+/* Star Rating Styles */
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse; /* Reverse the order of stars */
+    justify-content: flex-end; /* Align stars to the left */
+    margin-left:100px px;
+   
+    
+}
+
+.star-rating input {
+    display: none; /* Hide the radio buttons */
+}
+
+.star-rating label {
+    font-size: 50px;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #ffcc00; /* Yellow color for selected and hovered stars */
+}
+
+        

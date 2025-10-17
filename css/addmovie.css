@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    margin-left: 40%;
+    margin-top: 10vh;
+    width: fit-content;
+    padding: 20px;
+ 
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif
+}
+.container input {
+    width: 50vh;
+    padding: 10px;
+
+    border-radius: 7px;
+}
+.container textarea{
+    width: 50vh;
+    padding: 10px;
+border: 2px solid black;
+    border-radius: 7px;
+}
+.container button{
+    padding: 10px;
+    border-radius: 10px ;
+    
+}
