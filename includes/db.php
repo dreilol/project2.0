@@ -1,11 +1,8 @@
 <?php
-$host = 'db.fr-pari1.bengt.wasmernet.com
-';
-$dbname = 'dbdh343NHC2VcVUwus2eCarE';
-$user = '1e129b0870828000e506d7075c42
-';
-$password = '068f1e12-9b08-7ad6-8000-17eeb0cacb85
-';
+$host = 'db.fr-pari1.bengt.wasmernet.com';
+$dbname = 'dbEraVb7DgTyqNrL7JQMrmFh';
+$user = '1e638469710e80009b6a0a30d03b';
+$password = '068f1e63-8469-723e-8000-c4e4455daf40';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname", $user, $password);
