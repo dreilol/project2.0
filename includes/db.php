@@ -1,8 +1,8 @@
 <?php
-$host = 'db.fr-pari1.bengt.wasmernet.com';
-$dbname = 'dbEraVb7DgTyqNrL7JQMrmFh';
-$user = '1e638469710e80009b6a0a30d03b';
-$password = '068f1e63-8469-723e-8000-c4e4455daf40';
+$host = 'sql311.infinityfree.com';
+$dbname = 'if0_40189418_XXX';
+$user = 'if0_40189418';
+$password = 'idkIDKIk09';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname", $user, $password);
